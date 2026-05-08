@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Security — RustBuddy</title>
+<meta name="description" content="How RustBuddy keeps your account, tokens and Rust+ socket connections safe."/>
+<link rel="canonical" href="https://rustbuddy.example.com/security.html"/>
+<meta property="og:title" content="Security — RustBuddy"/>
+<meta property="og:description" content="How RustBuddy keeps your account, tokens and Rust+ socket connections safe."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://rustbuddy.example.com/security.html"/>
+<meta property="og:image" content="/img/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@rustbuddyapp"/>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="/css/site.css"/>
+
+</head>
+<body>
+
+  <header class="nav"><div class="container inner">
+    <a class="brand" href="/"><span class="logo">R</span> RustBuddy</a>
+    <nav class="links">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/download.html">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="/docs.html">Docs</a>
+    </nav>
+    <a class="btn" href="/app/">Sign in</a>
+    <a class="btn primary" href="/app/#/signup">Start free</a>
+  </div></header>
+
+<article class="post"><header><h1>Security overview</h1><p class="meta">Last updated: 2026-05-08</p></header>
+<h2>Authentication</h2><p>Bcrypt-hashed passwords (cost 12). HTTP-only, SameSite=Lax session cookies signed with HS256 JWTs. Sessions stored server-side and revocable.</p>
+<h2>Rust+ tokens</h2><p>Rust+ player tokens are stored in our database. They are scoped to the Rust server they were issued for and can only be used to talk to that server's RCON-less companion socket. They cannot be used to log into your Steam account.</p>
+<h2>API tokens</h2><p>API tokens for the Chrome extension are SHA-256 hashed at rest. The plaintext is shown to you exactly once at creation.</p>
+<h2>Transport</h2><p>HTTPS-only in production, HSTS preloaded. WebSocket frames carried over the same TLS connection.</p>
+<h2>Rate limiting</h2><p>Per-IP rate limits on every endpoint. Stricter limits on auth and pairing.</p>
+<h2>Disclosures</h2><p>Email <a href="mailto:security@rustbuddy.example.com">security@rustbuddy.example.com</a>. We acknowledge within 48h, fix critical issues within 7 days, and credit reporters in our hall of fame.</p>
+</article>
+
+  <footer><div class="container row">
+    <div>© <span id="y"></span> RustBuddy. Not affiliated with Facepunch Studios. Rust is a trademark of Facepunch Studios.</div>
+    <div class="links">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/security.html">Security</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/blog/">Blog</a>
+    </div>
+  </div></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Self-hosting RustBuddy on a $5 VPS — full walkthrough — RustBuddy Blog</title>
+<meta name="description" content="Step-by-step: provisioning, DNS, Docker Compose, HTTPS via Caddy, automated backups. 30 minutes to a private companion."/>
+<link rel="canonical" href="https://rustbuddy.example.com/blog/self-hosting-rustbuddy-vps.html"/>
+<meta property="og:title" content="Self-hosting RustBuddy on a $5 VPS — full walkthrough — RustBuddy Blog"/>
+<meta property="og:description" content="Step-by-step: provisioning, DNS, Docker Compose, HTTPS via Caddy, automated backups. 30 minutes to a private companion."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://rustbuddy.example.com/blog/self-hosting-rustbuddy-vps.html"/>
+<meta property="og:image" content="/img/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@rustbuddyapp"/>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="/css/site.css"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Self-hosting RustBuddy on a $5 VPS — full walkthrough","datePublished":"2025-05-04","author":{"@type":"Organization","name":"RustBuddy"},"description":"Step-by-step: provisioning, DNS, Docker Compose, HTTPS via Caddy, automated backups. 30 minutes to a private companion.","mainEntityOfPage":"https://rustbuddy.example.com/blog/self-hosting-rustbuddy-vps.html","image":"https://rustbuddy.example.com/img/og-image.png"}</script>
+</head>
+<body>
+
+  <header class="nav"><div class="container inner">
+    <a class="brand" href="/"><span class="logo">R</span> RustBuddy</a>
+    <nav class="links">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/download.html">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="/docs.html">Docs</a>
+    </nav>
+    <a class="btn" href="/app/">Sign in</a>
+    <a class="btn primary" href="/app/#/signup">Start free</a>
+  </div></header>
+
+
+      <article class="post">
+        <header>
+          <h1>Self-hosting RustBuddy on a $5 VPS — full walkthrough</h1>
+          <p class="meta">2025-05-04 · <span class="tag">self-host</span> <span class="tag">tutorial</span> · by RustBuddy Team</p>
+        </header>
+        
+<p>Want a fully private Rust+ companion that nobody else operates? Here's the 30-minute setup.</p>
+<h2>1. Provision a VPS</h2>
+<p>$5 Hetzner / DigitalOcean / Vultr. Ubuntu 22.04, 2GB RAM is plenty for a clan.</p>
+<h2>2. Install Docker</h2>
+<pre><code>curl -fsSL https://get.docker.com | sh
+sudo usermod -aG docker $USER</code></pre>
+<h2>3. Clone & configure</h2>
+<pre><code>git clone https://github.com/your-org/rustbuddy.git
+cd rustbuddy
+cp server/.env.example server/.env
+nano server/.env  # set JWT_SECRET, SMTP, VAPID keys</code></pre>
+<h2>4. HTTPS with Caddy</h2>
+<p>Edit <code>Caddyfile</code> and point a DNS A record at your VPS:</p>
+<pre><code>rustbuddy.yourdomain.com {
+  reverse_proxy rustbuddy:3000
+}</code></pre>
+<h2>5. Launch</h2>
+<pre><code>docker compose up -d</code></pre>
+<h2>6. Backups</h2>
+<p>SQLite is a single file. A nightly cron is enough:</p>
+<pre><code>0 4 * * * sqlite3 /var/lib/rustbuddy/data/rustbuddy.db ".backup /backups/rb-$(date +\%F).db"</code></pre>
+<p>Sync <code>/backups</code> to S3 or rsync.net for off-site safety. That's it — you have a private companion.</p>
+        <hr style="border-color:var(--line);margin:30px 0"/>
+        <p><a href="/blog/">← All posts</a> · <a href="/app/#/signup" class="btn primary">Try RustBuddy free</a></p>
+      </article>
+
+  <footer><div class="container row">
+    <div>© <span id="y"></span> RustBuddy. Not affiliated with Facepunch Studios. Rust is a trademark of Facepunch Studios.</div>
+    <div class="links">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/security.html">Security</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/blog/">Blog</a>
+    </div>
+  </div></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

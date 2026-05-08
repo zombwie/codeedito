@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>The complete Rust+ companion guide for 2025 — RustBuddy Blog</title>
+<meta name="description" content="Everything Rust+ can and cannot do, how to pair smart devices reliably, and how to layer automations on top with RustBuddy."/>
+<link rel="canonical" href="https://rustbuddy.example.com/blog/rust-plus-companion-guide-2025.html"/>
+<meta property="og:title" content="The complete Rust+ companion guide for 2025 — RustBuddy Blog"/>
+<meta property="og:description" content="Everything Rust+ can and cannot do, how to pair smart devices reliably, and how to layer automations on top with RustBuddy."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://rustbuddy.example.com/blog/rust-plus-companion-guide-2025.html"/>
+<meta property="og:image" content="/img/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@rustbuddyapp"/>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="/css/site.css"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"The complete Rust+ companion guide for 2025","datePublished":"2025-04-15","author":{"@type":"Organization","name":"RustBuddy"},"description":"Everything Rust+ can and cannot do, how to pair smart devices reliably, and how to layer automations on top with RustBuddy.","mainEntityOfPage":"https://rustbuddy.example.com/blog/rust-plus-companion-guide-2025.html","image":"https://rustbuddy.example.com/img/og-image.png"}</script>
+</head>
+<body>
+
+  <header class="nav"><div class="container inner">
+    <a class="brand" href="/"><span class="logo">R</span> RustBuddy</a>
+    <nav class="links">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/download.html">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="/docs.html">Docs</a>
+    </nav>
+    <a class="btn" href="/app/">Sign in</a>
+    <a class="btn primary" href="/app/#/signup">Start free</a>
+  </div></header>
+
+
+      <article class="post">
+        <header>
+          <h1>The complete Rust+ companion guide for 2025</h1>
+          <p class="meta">2025-04-15 · <span class="tag">guide</span> <span class="tag">rust-plus</span> · by RustBuddy Team</p>
+        </header>
+        
+<p>Rust+ is the official mobile companion for the survival game Rust. It exposes a small but powerful API: read your team chat, get the live server map, control smart switches, monitor smart alarms, and check storage monitors. This guide walks through what's actually possible in 2025 — and why a third-party companion like RustBuddy fills the gaps.</p>
+<h2>What Rust+ does well</h2>
+<ul><li>Push notifications when a Smart Alarm triggers.</li><li>One-tap toggle of Smart Switches.</li><li>A live map with cargo ship, patrol heli, CH47 and crate markers.</li><li>Reading the team chat and basic team status.</li></ul>
+<h2>Where the official app falls short</h2>
+<ul><li>Single device, no shared dashboard for tribes.</li><li>No history. Once a heli has come and gone, you'll never know it happened.</li><li>No automations. Every alarm is "ding". You can't filter, route or escalate.</li><li>No Discord, email, or webhooks.</li><li>No multi-server overview.</li></ul>
+<h2>Pairing workflow</h2>
+<p>Two ways to pair: in-game manually, or via FCM. The in-game flow opens a deep link to the phone app and embeds the four values: server IP, port, your Steam ID and a player token. The FCM flow lets a server-side listener intercept that pair message and ingest it automatically. RustBuddy supports both.</p>
+<h2>Automations layered on top</h2>
+<p>Once your alarms are live in RustBuddy, you can route them. Examples:</p>
+<ul><li>Funnel a "Tower South" alarm to a Discord webhook with @here.</li><li>Cooldown so a single raid doesn't spam 30 messages.</li><li>Combine alarms with chat keywords ("raid", "online", "base") to escalate only the real signal.</li></ul>
+<h2>Storage monitor inventory tracking</h2>
+<p>Storage monitors return inventory snapshots. RustBuddy stores a rolling history so you can answer "did anyone take stones from the airlock TC last hour?" without logging in.</p>
+<h2>Where to start</h2>
+<p>Sign up at <a href="/app/#/signup">RustBuddy</a>, pair one server, and create your first alert in under 5 minutes.</p>
+        <hr style="border-color:var(--line);margin:30px 0"/>
+        <p><a href="/blog/">← All posts</a> · <a href="/app/#/signup" class="btn primary">Try RustBuddy free</a></p>
+      </article>
+
+  <footer><div class="container row">
+    <div>© <span id="y"></span> RustBuddy. Not affiliated with Facepunch Studios. Rust is a trademark of Facepunch Studios.</div>
+    <div class="links">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/security.html">Security</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/blog/">Blog</a>
+    </div>
+  </div></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

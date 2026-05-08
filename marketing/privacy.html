@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Privacy Policy — RustBuddy</title>
+<meta name="description" content="How RustBuddy handles your data: what we store, what we never see, who we share with (no one)."/>
+<link rel="canonical" href="https://rustbuddy.example.com/privacy.html"/>
+<meta property="og:title" content="Privacy Policy — RustBuddy"/>
+<meta property="og:description" content="How RustBuddy handles your data: what we store, what we never see, who we share with (no one)."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://rustbuddy.example.com/privacy.html"/>
+<meta property="og:image" content="/img/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@rustbuddyapp"/>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="/css/site.css"/>
+
+</head>
+<body>
+
+  <header class="nav"><div class="container inner">
+    <a class="brand" href="/"><span class="logo">R</span> RustBuddy</a>
+    <nav class="links">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/download.html">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="/docs.html">Docs</a>
+    </nav>
+    <a class="btn" href="/app/">Sign in</a>
+    <a class="btn primary" href="/app/#/signup">Start free</a>
+  </div></header>
+
+<article class="post"><header><h1>Privacy Policy</h1><p class="meta">Last updated: 2026-05-08</p></header>
+<p>This document covers how RustBuddy ("we", "us") handles personal data. Plain English first; legalese later.</p>
+<h2>What we store</h2>
+<ul><li>Your email and a salted bcrypt hash of your password.</li><li>Your paired Rust servers (IP, port, in-game player ID and the player token issued to your phone by the game). These are required to talk to the Rust+ socket on your behalf.</li><li>Smart device pairings, alarm history, chat history (so you can scroll back).</li><li>Notification logs.</li></ul>
+<h2>What we don't store</h2>
+<ul><li>We never see your Steam credentials. Pairing uses Rust+ tokens, not Steam login.</li><li>We don't track your browsing outside RustBuddy, set advertising cookies, or sell anything to anyone.</li></ul>
+<h2>Cookies</h2><p>One session cookie (<code>rb_token</code>) for sign-in. Stripe sets its own cookies on its checkout page, which we don't host.</p>
+<h2>Data sharing</h2><p>None. The only third parties we send data to are: your SMTP provider when you ask us to email you, your Discord webhook when you ask us to, and Stripe when you upgrade.</p>
+<h2>Your rights</h2><p>You can export, edit or delete your data at any time from Settings. Deletes are immediate and cascading.</p>
+<h2>Contact</h2><p>Privacy questions: <a href="mailto:privacy@rustbuddy.example.com">privacy@rustbuddy.example.com</a>.</p>
+</article>
+
+  <footer><div class="container row">
+    <div>© <span id="y"></span> RustBuddy. Not affiliated with Facepunch Studios. Rust is a trademark of Facepunch Studios.</div>
+    <div class="links">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/security.html">Security</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/blog/">Blog</a>
+    </div>
+  </div></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

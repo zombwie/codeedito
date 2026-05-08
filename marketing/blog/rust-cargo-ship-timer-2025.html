@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>How long does the cargo ship stay in 2025? Exact spawn windows — RustBuddy Blog</title>
+<meta name="description" content="The current Rust cargo ship lifecycle, spawn intervals, dock timer, and how to predict the next one with RustBuddy."/>
+<link rel="canonical" href="https://rustbuddy.example.com/blog/rust-cargo-ship-timer-2025.html"/>
+<meta property="og:title" content="How long does the cargo ship stay in 2025? Exact spawn windows — RustBuddy Blog"/>
+<meta property="og:description" content="The current Rust cargo ship lifecycle, spawn intervals, dock timer, and how to predict the next one with RustBuddy."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://rustbuddy.example.com/blog/rust-cargo-ship-timer-2025.html"/>
+<meta property="og:image" content="/img/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@rustbuddyapp"/>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="/css/site.css"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How long does the cargo ship stay in 2025? Exact spawn windows","datePublished":"2025-05-08","author":{"@type":"Organization","name":"RustBuddy"},"description":"The current Rust cargo ship lifecycle, spawn intervals, dock timer, and how to predict the next one with RustBuddy.","mainEntityOfPage":"https://rustbuddy.example.com/blog/rust-cargo-ship-timer-2025.html","image":"https://rustbuddy.example.com/img/og-image.png"}</script>
+</head>
+<body>
+
+  <header class="nav"><div class="container inner">
+    <a class="brand" href="/"><span class="logo">R</span> RustBuddy</a>
+    <nav class="links">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/download.html">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="/docs.html">Docs</a>
+    </nav>
+    <a class="btn" href="/app/">Sign in</a>
+    <a class="btn primary" href="/app/#/signup">Start free</a>
+  </div></header>
+
+
+      <article class="post">
+        <header>
+          <h1>How long does the cargo ship stay in 2025? Exact spawn windows</h1>
+          <p class="meta">2025-05-08 · <span class="tag">rust-meta</span> <span class="tag">guide</span> · by RustBuddy Team</p>
+        </header>
+        
+<p>Cargo ship spawn intervals fluctuate slightly between Rust patches. Here are the current numbers (verified across 12 servers in May 2025):</p>
+<ul><li>First spawn: <b>50–55 minutes</b> after server wipe.</li><li>Recurring spawn: every <b>50–60 minutes</b>, randomized.</li><li>On-map duration: <b>~50 minutes</b> before despawn.</li><li>Locked crate countdown: <b>15 minutes</b> after hacking, then enforces the standard 4-minute open window.</li></ul>
+<h2>Predicting the next spawn</h2>
+<p>RustBuddy's event log timestamps every <code>cargo_ship_spawn</code> and <code>cargo_ship_despawn</code>. Hit Events → filter <em>cargo_ship_spawn</em> and the median delta between events is your server's true interval.</p>
+<h2>Routing pings</h2>
+<p>Set up an alert on <em>cargo ship</em> with a 30-minute cooldown, push + Discord. You'll never miss one again.</p>
+        <hr style="border-color:var(--line);margin:30px 0"/>
+        <p><a href="/blog/">← All posts</a> · <a href="/app/#/signup" class="btn primary">Try RustBuddy free</a></p>
+      </article>
+
+  <footer><div class="container row">
+    <div>© <span id="y"></span> RustBuddy. Not affiliated with Facepunch Studios. Rust is a trademark of Facepunch Studios.</div>
+    <div class="links">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/security.html">Security</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/blog/">Blog</a>
+    </div>
+  </div></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

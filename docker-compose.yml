@@ -1,0 +1,41 @@
+name: rustbuddy
+
+services:
+  rustbuddy:
+    build: .
+    image: rustbuddy:latest
+    container_name: rustbuddy
+    restart: unless-stopped
+    env_file: ./server/.env
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOST: 0.0.0.0
+      DB_PATH: /app/server/data/rustbuddy.db
+    volumes:
+      - rb-data:/app/server/data
+    ports:
+      - "3000:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: rustbuddy-caddy
+    restart: unless-stopped
+    depends_on: [rustbuddy]
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  rb-data:
+  caddy-data:
+  caddy-config:

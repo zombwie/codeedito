@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Documentation — RustBuddy</title>
+<meta name="description" content="How to pair your server, control devices, set up alerts, and self-host RustBuddy."/>
+<link rel="canonical" href="https://rustbuddy.example.com/docs.html"/>
+<meta property="og:title" content="Documentation — RustBuddy"/>
+<meta property="og:description" content="How to pair your server, control devices, set up alerts, and self-host RustBuddy."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://rustbuddy.example.com/docs.html"/>
+<meta property="og:image" content="/img/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@rustbuddyapp"/>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="/css/site.css"/>
+
+</head>
+<body>
+
+  <header class="nav"><div class="container inner">
+    <a class="brand" href="/"><span class="logo">R</span> RustBuddy</a>
+    <nav class="links">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/download.html">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="/docs.html">Docs</a>
+    </nav>
+    <a class="btn" href="/app/">Sign in</a>
+    <a class="btn primary" href="/app/#/signup">Start free</a>
+  </div></header>
+
+<article class="post"><header><h1>RustBuddy documentation</h1><p class="meta">Quick start, pairing, alerts and self-hosting.</p></header>
+<h2 id="quickstart">Quick start</h2>
+<ol><li>Sign up at <a href="/app/">/app/</a>.</li><li>Pair a server (in-game Rust+ menu, or via FCM listener).</li><li>Pair smart devices.</li><li>Create alerts under "Alerts".</li></ol>
+
+<h2 id="pairing">Pairing your server</h2>
+<p>The fastest way is the FCM auto-pair: run our helper once and any server you pair from the in-game Rust+ menu lands in your dashboard automatically.</p>
+<pre><code>npx @liamcottle/rustplus.js fcm-register
+# Outputs a JSON file. Paste its contents into Settings → FCM credentials.</code></pre>
+<p>Manual pairing also works. From in-game press <kbd>Esc → Rust+ → Pair Server</kbd> and copy the four values into "+ Pair server".</p>
+
+<h2 id="devices">Pairing smart devices</h2>
+<p>Hold <kbd>USE</kbd> on a Smart Switch / Smart Alarm / Storage Monitor and choose "Pair with Rust+". Either FCM picks it up automatically or you paste the entity ID into "+ Add device".</p>
+
+<h2 id="alerts">Alerts</h2>
+<p>Each alert has: a trigger (alarm, cargo, heli, ch47, crate, chat, etc.), optional server scope, channels (push/email/Discord/webhook), and a cooldown.</p>
+
+<h2 id="extension">Chrome extension</h2>
+<p>Install the extension, open Settings, paste your RustBuddy URL and an API token from <em>Account → API tokens</em>. The extension polls for new alerts and pops a desktop notification.</p>
+
+<h2 id="self-host">Self-hosting</h2>
+<pre><code>git clone https://github.com/your-org/rustbuddy.git
+cd rustbuddy
+cp server/.env.example server/.env  # edit secrets
+docker compose up -d</code></pre>
+<p>Default config uses SQLite — perfect for tribes. For clans we recommend Postgres; swap the DB driver and point <code>DB_URL</code> at it.</p>
+
+<h2 id="api">REST API</h2>
+<p>Token in <code>X-API-Token</code> header (or session cookie). Endpoints:</p>
+<pre><code>GET  /api/servers
+POST /api/servers
+GET  /api/devices?server_id=ID
+POST /api/devices/:id/toggle
+GET  /api/alerts
+POST /api/alerts
+GET  /api/events
+GET  /api/chat/:server_id
+POST /api/chat/:server_id</code></pre>
+<p>All responses are JSON. Full schema in <a href="https://github.com/your-org/rustbuddy/blob/main/docs/API.md">docs/API.md</a>.</p>
+
+</article>
+
+  <footer><div class="container row">
+    <div>© <span id="y"></span> RustBuddy. Not affiliated with Facepunch Studios. Rust is a trademark of Facepunch Studios.</div>
+    <div class="links">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/security.html">Security</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/blog/">Blog</a>
+    </div>
+  </div></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+# RustBuddy reverse proxy. Replace `rustbuddy.example.com` with your domain.
+{
+  email admin@example.com
+}
+
+rustbuddy.example.com {
+  encode gzip zstd
+
+  header {
+    Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    X-Content-Type-Options "nosniff"
+    Referrer-Policy "strict-origin-when-cross-origin"
+    Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    -Server
+  }
+
+  # WebSocket upgrade for /ws
+  @ws {
+    path /ws
+    header Connection *Upgrade*
+    header Upgrade websocket
+  }
+  reverse_proxy @ws rustbuddy:3000
+
+  reverse_proxy /api/* rustbuddy:3000
+  reverse_proxy /app/* rustbuddy:3000
+  reverse_proxy rustbuddy:3000   # marketing static
+}

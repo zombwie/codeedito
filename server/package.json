@@ -1,0 +1,36 @@
+{
+  "name": "rustbuddy-server",
+  "version": "1.0.0",
+  "description": "RustBuddy backend - Rust+ companion app server",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "init-db": "node src/db/init.js",
+    "fcm-register": "node scripts/fcm-register.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@liamcottle/push-receiver": "^0.0.4",
+    "@liamcottle/rustplus.js": "^2.5.0",
+    "axios": "^1.6.5",
+    "bcrypt": "^5.1.1",
+    "better-sqlite3": "^11.3.0",
+    "compression": "^1.7.4",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.9.8",
+    "stripe": "^14.14.0",
+    "web-push": "^3.6.7",
+    "ws": "^8.16.0",
+    "zod": "^3.22.4"
+  },
+  "license": "MIT"
+}

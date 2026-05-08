@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Download — RustBuddy mobile, web and Chrome extension</title>
+<meta name="description" content="Use RustBuddy from any browser, install the PWA on iOS or Android, or grab the Chrome extension for one-click control."/>
+<link rel="canonical" href="https://rustbuddy.example.com/download.html"/>
+<meta property="og:title" content="Download — RustBuddy mobile, web and Chrome extension"/>
+<meta property="og:description" content="Use RustBuddy from any browser, install the PWA on iOS or Android, or grab the Chrome extension for one-click control."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://rustbuddy.example.com/download.html"/>
+<meta property="og:image" content="/img/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@rustbuddyapp"/>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="/css/site.css"/>
+
+</head>
+<body>
+
+  <header class="nav"><div class="container inner">
+    <a class="brand" href="/"><span class="logo">R</span> RustBuddy</a>
+    <nav class="links">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/download.html">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="/docs.html">Docs</a>
+    </nav>
+    <a class="btn" href="/app/">Sign in</a>
+    <a class="btn primary" href="/app/#/signup">Start free</a>
+  </div></header>
+
+
+<section><div class="container">
+<h2>Install RustBuddy</h2>
+<p class="sub">RustBuddy runs anywhere a browser does. Pick your favorite.</p>
+<div class="feature-grid">
+<div class="feature"><div class="icon">🌐</div><h3>Web app</h3><p>No install. Sign in at <a href="/app/">/app/</a> in any modern browser.</p><a class="btn primary" href="/app/">Open web app</a></div>
+<div class="feature"><div class="icon">📱</div><h3>Mobile (PWA)</h3><p>Open <a href="/app/">/app/</a> on iOS or Android, then "Add to Home Screen". Native push.</p><a class="btn" href="/app/">Install on phone</a></div>
+<div class="feature"><div class="icon">🧩</div><h3>Chrome extension</h3><p>Control devices and read chat from the toolbar. Background notifications.</p><a class="btn" href="https://chrome.google.com/webstore/" rel="nofollow">Get extension</a></div>
+</div>
+</div></section>
+<section><div class="container">
+<h2>Self-host with Docker</h2>
+<p class="sub">One <code>docker compose up -d</code> away. SQLite by default, swap to Postgres for clans.</p>
+<pre><code># clone, configure, run
+git clone https://github.com/your-org/rustbuddy.git
+cd rustbuddy
+cp server/.env.example server/.env  # edit values
+docker compose up -d</code></pre>
+<a class="btn primary" href="/docs.html#self-host">Read the self-host guide</a>
+</div></section>
+
+  <footer><div class="container row">
+    <div>© <span id="y"></span> RustBuddy. Not affiliated with Facepunch Studios. Rust is a trademark of Facepunch Studios.</div>
+    <div class="links">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/security.html">Security</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/blog/">Blog</a>
+    </div>
+  </div></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

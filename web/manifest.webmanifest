@@ -1,0 +1,16 @@
+{
+  "name": "RustBuddy",
+  "short_name": "RustBuddy",
+  "description": "Rust+ companion dashboard: maps, smart devices, raid alarms, team chat.",
+  "scope": "/app/",
+  "start_url": "/app/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0e0e10",
+  "background_color": "#0e0e10",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/img/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>RustBuddy</title>
+  <link rel="stylesheet" href="popup.css"/>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo"><span>R</span></div>
+      <div>
+        <strong>RustBuddy</strong>
+        <small id="status-pill">disconnected</small>
+      </div>
+    </div>
+    <button id="settings-btn" class="ghost" title="Settings">⚙</button>
+  </header>
+
+  <main>
+    <section id="login-view" hidden>
+      <p>Configure your RustBuddy server URL and API token.</p>
+      <button id="open-options" class="primary">Open settings</button>
+    </section>
+
+    <section id="server-view" hidden>
+      <label>Active server
+        <select id="server-select"></select>
+      </label>
+
+      <div class="tabs">
+        <button data-tab="devices" class="tab active">Devices</button>
+        <button data-tab="map" class="tab">Map</button>
+        <button data-tab="chat" class="tab">Chat</button>
+        <button data-tab="events" class="tab">Events</button>
+      </div>
+
+      <div id="tab-devices" class="tab-pane">
+        <div id="devices-list" class="list">Loading…</div>
+      </div>
+      <div id="tab-map" class="tab-pane" hidden>
+        <img id="map-img" alt="Server map"/>
+        <div class="row" style="margin-top:6px"><button id="refresh-map" class="ghost">Refresh map</button></div>
+      </div>
+      <div id="tab-chat" class="tab-pane" hidden>
+        <div id="chat-list" class="chat-box"></div>
+        <form id="chat-form"><input id="chat-input" placeholder="Type team message…" maxlength="280"/><button class="primary">Send</button></form>
+      </div>
+      <div id="tab-events" class="tab-pane" hidden>
+        <div id="events-list" class="list">Loading…</div>
+      </div>
+    </section>
+
+    <section id="loading-view"><p>Loading…</p></section>
+  </main>
+
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

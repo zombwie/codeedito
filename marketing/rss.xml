@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>RustBuddy Blog</title>
+<link>https://rustbuddy.example.com/blog/</link>
+<description>Guides, tutorials and updates for Rust+ players.</description>
+<item>
+<title>How long does the cargo ship stay in 2025? Exact spawn windows</title>
+<link>https://rustbuddy.example.com/blog/rust-cargo-ship-timer-2025.html</link>
+<guid>https://rustbuddy.example.com/blog/rust-cargo-ship-timer-2025.html</guid>
+<pubDate>Thu, 08 May 2025 00:00:00 GMT</pubDate>
+<description>The current Rust cargo ship lifecycle, spawn intervals, dock timer, and how to predict the next one with RustBuddy.</description>
+</item>
+<item>
+<title>Self-hosting RustBuddy on a $5 VPS — full walkthrough</title>
+<link>https://rustbuddy.example.com/blog/self-hosting-rustbuddy-vps.html</link>
+<guid>https://rustbuddy.example.com/blog/self-hosting-rustbuddy-vps.html</guid>
+<pubDate>Sun, 04 May 2025 00:00:00 GMT</pubDate>
+<description>Step-by-step: provisioning, DNS, Docker Compose, HTTPS via Caddy, automated backups. 30 minutes to a private companion.</description>
+</item>
+<item>
+<title>12 Rust Smart Switch automations you should steal</title>
+<link>https://rustbuddy.example.com/blog/rust-smart-switch-automation-ideas.html</link>
+<guid>https://rustbuddy.example.com/blog/rust-smart-switch-automation-ideas.html</guid>
+<pubDate>Tue, 29 Apr 2025 00:00:00 GMT</pubDate>
+<description>From auto-furnace toggles to airlock interlocks, here are 12 RustBuddy-ready automations for tribes that hate doing chores.</description>
+</item>
+<item>
+<title>The best raid alarm setup in Rust (2025 meta)</title>
+<link>https://rustbuddy.example.com/blog/best-raid-alarm-setup-rust-2025.html</link>
+<guid>https://rustbuddy.example.com/blog/best-raid-alarm-setup-rust-2025.html</guid>
+<pubDate>Tue, 22 Apr 2025 00:00:00 GMT</pubDate>
+<description>Smart Alarms, Tesla coils, samsites, decoys — the layered system that catches raids early, ranked by signal-to-noise.</description>
+</item>
+<item>
+<title>The complete Rust+ companion guide for 2025</title>
+<link>https://rustbuddy.example.com/blog/rust-plus-companion-guide-2025.html</link>
+<guid>https://rustbuddy.example.com/blog/rust-plus-companion-guide-2025.html</guid>
+<pubDate>Tue, 15 Apr 2025 00:00:00 GMT</pubDate>
+<description>Everything Rust+ can and cannot do, how to pair smart devices reliably, and how to layer automations on top with RustBuddy.</description>
+</item>
+</channel></rss>

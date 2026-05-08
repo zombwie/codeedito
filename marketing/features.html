@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Features — RustBuddy: smart device control, live map, raid alerts</title>
+<meta name="description" content="Every Rust+ feature in one dashboard: smart switches, alarms, storage monitors, live map markers, team chat, automated raid alerts via push, email, Discord and webhooks."/>
+<link rel="canonical" href="https://rustbuddy.example.com/features.html"/>
+<meta property="og:title" content="Features — RustBuddy: smart device control, live map, raid alerts"/>
+<meta property="og:description" content="Every Rust+ feature in one dashboard: smart switches, alarms, storage monitors, live map markers, team chat, automated raid alerts via push, email, Discord and webhooks."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://rustbuddy.example.com/features.html"/>
+<meta property="og:image" content="/img/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@rustbuddyapp"/>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="/css/site.css"/>
+
+</head>
+<body>
+
+  <header class="nav"><div class="container inner">
+    <a class="brand" href="/"><span class="logo">R</span> RustBuddy</a>
+    <nav class="links">
+      <a href="/features.html">Features</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/download.html">Download</a>
+      <a href="/blog/">Blog</a>
+      <a href="/docs.html">Docs</a>
+    </nav>
+    <a class="btn" href="/app/">Sign in</a>
+    <a class="btn primary" href="/app/#/signup">Start free</a>
+  </div></header>
+
+
+<section class="hero" style="padding:60px 0 30px">
+  <div class="container">
+    <h1>Built for tribes that don't sleep</h1>
+    <p class="lead" style="max-width:640px">RustBuddy turns the official Rust+ socket into a real cockpit: dashboards, history, automations, multi-server, and a Chrome extension you actually want to use.</p>
+  </div>
+</section>
+<section><div class="container">
+<h2>Smart device control</h2>
+<p class="sub">Pair switches, alarms and storage monitors. Flip them anywhere. Group them by base. Audit every state change.</p>
+<div class="feature-grid">
+  <div class="feature"><div class="icon">⚡</div><h3>Switches</h3><p>One-tap toggle. Bulk actions for entire bases. Auto-off cooldown timers.</p></div>
+  <div class="feature"><div class="icon">⏰</div><h3>Smart Alarms</h3><p>Triggers feed straight into the alert engine. Per-alarm cooldown and routing.</p></div>
+  <div class="feature"><div class="icon">▤</div><h3>Storage monitors</h3><p>Live inventory snapshots. Alert when low on stone, scrap or sulfur.</p></div>
+</div>
+</div></section>
+<section><div class="container">
+<h2>Live server map</h2>
+<p class="sub">15-second polling on cargo ship, patrol heli, CH47, locked crates and teammates. Auto despawn detection. Heli logs.</p>
+<div class="split">
+  <div class="mockup"><div class="bar"><i></i><i></i><i></i></div><img src="/img/og-image.png" alt="Live map"/></div>
+  <div>
+    <ul style="color:var(--muted)">
+      <li>Cargo ship spawn / despawn timeline</li>
+      <li>Heli kill detection (when its marker disappears with a crate appearing)</li>
+      <li>Vendor location index</li>
+      <li>Teammate position dots</li>
+    </ul>
+  </div>
+</div>
+</div></section>
+<section><div class="container">
+<h2>Alerts that route to where you'll actually see them</h2>
+<p class="sub">Push, email, Discord webhooks and HTTP webhooks. Per-alert cooldowns, server scoping and keyword filters for chat triggers.</p>
+<div class="feature-grid">
+  <div class="feature"><div class="icon">🔔</div><h3>Push</h3><p>Web Push to phone / desktop. Works even when the dashboard is closed.</p></div>
+  <div class="feature"><div class="icon">✉</div><h3>Email</h3><p>Plain-text + branded HTML. Bring your SMTP.</p></div>
+  <div class="feature"><div class="icon">🔌</div><h3>Discord & Webhooks</h3><p>Drop in a Discord webhook URL. Or fire any HTTP webhook with the event payload.</p></div>
+</div>
+</div></section>
+<section><div class="container">
+<h2>Chrome extension</h2>
+<p class="sub">Toolbar control of every device, server status, chat and live notifications — without opening the dashboard.</p>
+<div class="split">
+<div>
+  <ul style="color:var(--muted)">
+    <li>Token-scoped, no credential reuse</li>
+    <li>Background polling for new alerts</li>
+    <li>Send team chat from the popup</li>
+    <li>Map preview & event stream</li>
+  </ul>
+  <a class="btn primary" href="/download.html">Get the extension</a>
+</div>
+<div class="mockup"><div class="bar"><i></i><i></i><i></i></div><img src="/img/og-image.png" alt="Chrome extension"/></div>
+</div>
+</div></section>
+
+  <footer><div class="container row">
+    <div>© <span id="y"></span> RustBuddy. Not affiliated with Facepunch Studios. Rust is a trademark of Facepunch Studios.</div>
+    <div class="links">
+      <a href="/privacy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/security.html">Security</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/blog/">Blog</a>
+    </div>
+  </div></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+node_modules
+**/node_modules
+.git
+.gitignore
+*.log
+data
+*.db
+*.db-journal
+.env
+.env.*
+.idea
+.vscode
+coverage
+tmp
+docs/screenshots
